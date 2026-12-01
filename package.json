@@ -1,6 +1,6 @@
 {
   "name": "bucket-split-ts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Maps subject strings to fixed buckets by hash, optionally with weights.",
   "type": "module",
   "main": "src/index.js",
